@@ -44,8 +44,7 @@ export default function Selector() {
             setselectcolor(false)
         }    
     },[category,amount])
-//   style={{textAlign: 'center',color: '#f4fb91d3'}} 
-// style={{backgroundColor:'#690f7a', color:'white', padding:'20px', borderRadius:'10px',width:'61%'}}
+
     return <>
         <div >
             <h1  >Budget Tracker</h1>
