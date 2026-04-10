@@ -13,7 +13,7 @@ export default function Displayform() {
 
 
     return <>
-    <div>
+    <div style={{boxShadow:'0 4px 10px rgba(0,0,0,0.3)'}}>
         <table cellPadding="15px" >
             <thead>
             <tr>

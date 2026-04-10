@@ -47,7 +47,8 @@ export default function Selector() {
    
 
     return <>
-        <div>
+        <div style={{backgroundColor:'#690f7a', color:'white', padding:'20px', borderRadius:'10px',width:'61%'}}>
+            <h1 style={{textAlign: 'center',color: '#f4fb91d3'}} >Budget Tracker</h1>
             <form onSubmit={handleSubmit}>
                 <label>Description:</label>
                 <input type="text" onChange={(e) => setdescription(e.target.value)} value={description} />
