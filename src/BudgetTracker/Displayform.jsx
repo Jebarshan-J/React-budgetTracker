@@ -11,9 +11,9 @@ export default function Displayform() {
 
 
 
-
+// style={{boxShadow:'0 4px 10px rgba(0,0,0,0.3)'}}
     return <>
-    <div style={{boxShadow:'0 4px 10px rgba(0,0,0,0.3)'}}>
+    <div >
         <table cellPadding="15px" >
             <thead>
             <tr>
