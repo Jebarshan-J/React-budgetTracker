@@ -47,7 +47,6 @@ export default function Selector() {
 
     return <>
         <div >
-            <h1  >Budget Tracker</h1>
             <form onSubmit={handleSubmit}>
                 <label>Description:</label>
                 <input type="text" onChange={(e) => setdescription(e.target.value)} value={description} />

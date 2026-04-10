@@ -37,6 +37,7 @@ export default function Budgetmain() {
  }
 
     return <TaskContext value={{ task, addtask, deletetask, index }}>
+        <h1 style={{textAlign: 'center',color: '#0a407a'}} >Budget Tracker</h1>
         <div className="twoform">
         <Selector />
         <Displayform />
